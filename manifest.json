@@ -1,0 +1,29 @@
+{
+  "slug": "nuvempix-cashguard-margin-protect",
+  "name": "NuvemPix CashGuard & Margin Protect",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • Pagamentos & Margem PIX",
+  "pitch_summary": "Automatiza o desconto progressivo via PIX na Nuvemshop recalculando a margem líquida em tempo real contra as taxas dos gateways de pagamento, bloqueando pedidos com prejuízo operacional e emitindo estornos automáticos de segurança via API webhooks.",
+  "price_display": "R$ 97,00/mês",
+  "actions": [
+    "validate_pix_discount_margin",
+    "calculate_net_payout",
+    "reconcile_gateway_webhook"
+  ],
+  "sample_payload": {
+    "store_id": 984321,
+    "order_id": "ORD-2023-8891",
+    "gross_order_amount": 450.0,
+    "payment_method": "pix",
+    "gateway_fee_percentage": 0.99,
+    "minimum_margin_threshold": 15.0,
+    "enforce_block_on_deficit": true
+  },
+  "scopes": [
+    "read_orders",
+    "write_orders",
+    "read_products",
+    "read_customers"
+  ],
+  "payment_url": "https://buy.stripe.com/28E6oJ9kd5u21lOgUH9N22G"
+}
